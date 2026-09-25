@@ -289,7 +289,6 @@ PRODUCT_COPY_FILES += \
     vendor/ctyon/ct07/proprietary/lib/libdexinterpret.so:system/lib/libdexinterpret.so \
     vendor/ctyon/ct07/proprietary/lib/libdirect-coredump.so:system/lib/libdirect-coredump.so \
     vendor/ctyon/ct07/proprietary/lib/libdngop.so:system/lib/libdngop.so \
-    vendor/ctyon/ct07/proprietary/lib/libdpframework.so:system/lib/libdpframework.so \
     vendor/ctyon/ct07/proprietary/lib/libdrmmtkutil.so:system/lib/libdrmmtkutil.so \
     vendor/ctyon/ct07/proprietary/lib/libdrmmtkwhitelist.so:system/lib/libdrmmtkwhitelist.so \
     vendor/ctyon/ct07/proprietary/lib/libem_bt_jni.so:system/lib/libem_bt_jni.so \
@@ -445,3 +444,6 @@ PRODUCT_COPY_FILES += \
     vendor/ctyon/ct07/proprietary/xbin/bwrite:system/xbin/bwrite \
     vendor/ctyon/ct07/proprietary/xbin/dexdump:system/xbin/dexdump \
     vendor/ctyon/ct07/proprietary/xbin/mnld:system/xbin/mnld
+
+PRODUCT_PACKAGES += \
+    libdpframework
