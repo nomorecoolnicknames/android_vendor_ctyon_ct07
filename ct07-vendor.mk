@@ -132,7 +132,7 @@ PRODUCT_COPY_FILES += \
     vendor/ctyon/ct07/proprietary/vendor/etc/wifi/wpa_supplicant_overlay.conf:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/wpa_supplicant_overlay.conf \
     vendor/ctyon/ct07/proprietary/lib/egl/egl.cfg:system/lib/egl/egl.cfg \
     vendor/ctyon/ct07/proprietary/lib/egl/libGLES_mali.so:system/lib/egl/libGLES_mali.so \
-    vendor/ctyon/ct07/proprietary/lib/hw/audio.primary.mt6737t.so:system/lib/hw/audio.primary.mt6737t.so \
+    vendor/ctyon/ct07/proprietary/lib/hw/audio.primary.mt6737t.so:system/vendor/lib/hw/audio.primary.mt6737t.so \
     vendor/ctyon/ct07/proprietary/lib/hw/camera.mt6737t.so:system/lib/hw/camera.mt6737t.so \
     vendor/ctyon/ct07/proprietary/lib/hw/gps.mt6737t.so:system/lib/hw/gps.mt6737t.so \
     vendor/ctyon/ct07/proprietary/lib/hw/gralloc.mt6737t.so:system/lib/hw/gralloc.mt6737t.so \
