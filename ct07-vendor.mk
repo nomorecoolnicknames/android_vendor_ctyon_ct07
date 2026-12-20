@@ -233,7 +233,7 @@ PRODUCT_COPY_FILES += \
     vendor/ctyon/ct07/proprietary/lib/libfgauge.so:system/lib/libfgauge.so \
     vendor/ctyon/ct07/proprietary/lib/libfile_op.so:system/lib/libfile_op.so \
     vendor/ctyon/ct07/proprietary/lib/libfmcust.so:system/lib/libfmcust.so \
-    vendor/ctyon/ct07/proprietary/lib/libfs_mgr.so:system/lib/libfs_mgr.so \
+    vendor/ctyon/ct07/proprietary/lib/libfsmgr6.so:system/lib/libfsmgr6.so \
     vendor/ctyon/ct07/proprietary/lib/libgabi++.so:system/lib/libgabi++.so \
     vendor/ctyon/ct07/proprietary/lib/libgas.so:system/lib/libgas.so \
     vendor/ctyon/ct07/proprietary/lib/libged.so:system/lib/libged.so \
