@@ -332,7 +332,7 @@ PRODUCT_COPY_FILES += \
     vendor/ctyon/ct07/proprietary/vendor/lib/libwvdrm_L3.so:$(TARGET_COPY_OUT_VENDOR)/lib/libwvdrm_L3.so \
     vendor/ctyon/ct07/proprietary/xbin/BGW:system/xbin/BGW \
     vendor/ctyon/ct07/proprietary/xbin/bwrite:system/xbin/bwrite \
-    vendor/ctyon/ct07/proprietary/xbin/mnld:system/xbin/mnld
+    vendor/ctyon/ct07/proprietary/xbin/mnld:system/bin/mnld
 
 PRODUCT_PACKAGES += \
     librilmtk \
